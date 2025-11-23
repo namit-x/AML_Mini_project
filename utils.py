@@ -32,5 +32,16 @@ def preprocess(input_data):
 
     document = input_data['dialogue']
     summary = input_data['summary']
-    
+
     return document, summary
+
+
+
+
+# import os
+# os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
+# import warnings
+# warnings.filterwarnings("ignore", category=UserWarning)
+# from transformers.utils.logging import disable_progress_bar, set_verbosity_error
+# disable_progress_bar()
+# set_verbosity_error()
